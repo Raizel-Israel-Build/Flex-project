@@ -1,0 +1,54 @@
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: beige;
+    padding: 10px;
+}
+
+nav .links {
+    display: flex;
+    gap:15px;
+}
+
+nav .links a {
+    text-decoration: none;
+}
+
+main .Hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 60vh;
+}
+
+main .cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+main .cards .one {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1 1 250px;
+    background-color: #F2F0ED;
+}
+
+main .cards .two {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1 1 250px;
+    background-color: #F2F0ED;
+}
+
+main .cards .three {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex: 1 1 250px;
+    background-color: #F2F0ED;
+}
